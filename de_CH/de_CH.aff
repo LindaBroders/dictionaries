@@ -585,6 +585,14 @@ WORDCHARS ß-.
 #   be a special word but - is handled as a affix now
 COMPOUNDMIN 2
 
+# numbers written as one word, e.g. zweitausendsechsundzwanzig, neunzehnhundertfünfundachtzig
+# 1: 1-99 at the end (eins), 2: 1-99 before tausend (ein), 3: hundert-neunhundert,
+# 4: tausend, 5: elfhundert-neunzehnhundert (years)
+COMPOUNDRULE 3
+COMPOUNDRULE 31
+COMPOUNDRULE 51
+COMPOUNDRULE 3?2?43?1?
+
 # this ones are for Duden R36 (old orthography)
 #CHECKCOMPOUNDPATTERN 2  #oldspell
 #CHECKCOMPOUNDPATTERN ee e #oldspell
